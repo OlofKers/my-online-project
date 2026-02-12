@@ -1,0 +1,30 @@
+html{
+    text-align: center;
+    background: sandybrown
+}
+h1{
+    color:brown;
+}
+
+h2{
+    color: yellow;
+}
+
+p{
+    width: 400px;
+    margin: 20px auto;
+}
+
+img{
+    margin: 30px;
+    border-radius: 360px;
+    border: 7px solid salmon;
+}
+
+img:hover{
+    box-shadow: 0 0 20px;
+}
+
+#speciaal{
+    border-color:blueviolet;
+}
